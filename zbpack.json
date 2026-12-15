@@ -1,3 +1,0 @@
-{
-  "start_command": "(php artisan config:cache || true) && (php artisan storage:link || true) && (php artisan migrate --force && php artisan db:seed --force || true) && _startup"
-}
