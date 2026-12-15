@@ -18,4 +18,6 @@ if [ -n "${DB_HOST:-}" ] && [ "${DB_HOST}" != "127.0.0.1" ]; then
     php artisan db:seed --force || true
 fi
 
+chown -R www-data:www-data storage bootstrap/cache
+
 exec apache2-foreground
